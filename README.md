@@ -2,6 +2,10 @@
 
 ### Financial Performance Analysis | FY2022–FY2025 | Microsoft Excel
 
+## Dashboard Preview
+
+![Apple Financial Dashboard](./download.png)
+
 ## Project Overview
 
 This project analyzes Apple's financial performance between FY2022 and FY2025 using Microsoft Excel. The objective is to evaluate the company's profitability, liquidity, financial stability, and cash generation through financial statement analysis and data visualization.
